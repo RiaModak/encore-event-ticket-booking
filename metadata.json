@@ -1,0 +1,6 @@
+{
+  "name": "Encore",
+  "description": "Classic theatre and live venue ticket booking platform with box-office inventory management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
